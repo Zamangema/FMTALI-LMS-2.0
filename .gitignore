@@ -1,0 +1,14 @@
+target/
+*.class
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+application-local.properties
+application-prod.properties
+application-local.yml
+application-prod.yml
+node_modules/
+dist/
+.DS_Store
